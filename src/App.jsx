@@ -15,7 +15,7 @@ export default function App() {
 
     try {
       const res = await fetch(
-        "https://y0mnaa.app.n8n.cloud/webhook-test/generate-content",
+        "https://y0mnaa.app.n8n.cloud/webhook/generate-content",
         {
           method: "POST",
           headers: {
